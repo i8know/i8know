@@ -1,0 +1,24 @@
+{
+  "username": "i8know",
+  "displayName": "Satou_kazuma06",
+  "role": "TypeScript/HTML/CSS developer",
+  "location": "the public internet",
+  "terminalHost": "devos",
+  "aboutEyebrow": "ABOUT",
+  "aboutHeadline": [
+    "Engineer building with TypeScript and shipping",
+    "open source."
+  ],
+  "aboutStatus": "open to collaboration",
+  "featuredRepos": [
+    "GoRaku",
+    "GoJake"
+  ],
+  "maxLanguages": 5,
+  "ascii": {
+    "cols": 58,
+    "rows": 32,
+    "invert": "auto",
+    "contrastCutoff": 3
+  }
+}

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="236" viewBox="0 0 850 236" role="img">
+  <defs>
+    <clipPath id="clip-signal">
+      <rect x="1" y="1" width="848" height="234" rx="18"/>
+    </clipPath>
+    <clipPath id="inner-clip-signal">
+      <rect x="16" y="16" width="818" height="204" rx="14"/>
+    </clipPath>
+
+    <!-- Aurora mesh ambient glows -->
+    <radialGradient id="g-blue-signal" cx="19%" cy="4%" r="48%" fx="19%" fy="4%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#1d4ed8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-emerald-signal" cx="70%" cy="16%" r="44%" fx="70%" fy="16%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-violet-signal" cx="62%" cy="100%" r="46%" fx="62%" fy="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-cyan-signal" cx="95%" cy="85%" r="36%" fx="95%" fy="85%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Frame border gradients -->
+    <linearGradient id="outer-stroke-signal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="inner-stroke-signal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="top-sheen-signal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#93c5fd" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#6ee7b7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+        <linearGradient id="sig-bar-0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="sig-bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="sig-bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="sig-bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    @keyframes blink {
+      0%, 58% { opacity: 1; }
+      59%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    
+  </style>
+
+  <!-- Outer aurora glass frame -->
+  <g clip-path="url(#clip-signal)">
+    <rect x="0" y="0" width="850" height="236" fill="#080c15"/>
+    <rect x="0" y="0" width="850" height="236" fill="url(#g-blue-signal)"/>
+    <rect x="0" y="0" width="850" height="236" fill="url(#g-emerald-signal)"/>
+    <rect x="0" y="0" width="850" height="236" fill="url(#g-violet-signal)"/>
+    <rect x="0" y="0" width="850" height="236" fill="url(#g-cyan-signal)"/>
+  </g>
+  <rect x="1" y="1" width="848" height="234" rx="18" fill="none" stroke="url(#outer-stroke-signal)" stroke-width="1.2"/>
+
+  <!-- Inner recessed dark glass surface -->
+  <rect x="16" y="16" width="818" height="204" rx="14" fill="#070b13" fill-opacity="0.72" stroke="url(#inner-stroke-signal)" stroke-width="1"/>
+  <line x1="36" y1="16.5" x2="814" y2="16.5" stroke="url(#top-sheen-signal)" stroke-width="1"/>
+
+    <text x="42" y="62" class="sans" font-size="23" font-weight="800" letter-spacing="-0.4" fill="#f8fafc">Profile Signal</text>
+  <text x="42" y="83" class="sans" font-size="12.5" fill="#94a3b8">Live GitHub stats · auto-synced daily</text>
+  <circle cx="798" cy="58" r="6" fill="#3b82f6" fill-opacity="0.22" class="pulse"/>
+  <circle cx="798" cy="58" r="3.5" fill="#3b82f6" class="pulse"/>
+
+  <g>
+    <rect x="41" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <text x="59" y="129" class="sans" font-size="12" font-weight="500" fill="#94a3b8">Stars</text>
+    <text x="59" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#60a5fa">3</text>
+    <rect x="59" y="185" width="144" height="5.5" rx="2.75" fill="#1e293b" fill-opacity="0.8"/>
+    <rect x="59" y="185" width="43.3" height="5.5" rx="2.75" fill="url(#sig-bar-0)"/>
+  </g>
+  <g>
+    <rect x="237" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <text x="255" y="129" class="sans" font-size="12" font-weight="500" fill="#94a3b8">Contributions</text>
+    <text x="255" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#22d3ee">161</text>
+    <rect x="255" y="185" width="144" height="5.5" rx="2.75" fill="#1e293b" fill-opacity="0.8"/>
+    <rect x="255" y="185" width="122.2" height="5.5" rx="2.75" fill="url(#sig-bar-1)"/>
+  </g>
+  <g>
+    <rect x="433" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <text x="451" y="129" class="sans" font-size="12" font-weight="500" fill="#94a3b8">Repos</text>
+    <text x="451" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#a855f7">8</text>
+    <rect x="451" y="185" width="144" height="5.5" rx="2.75" fill="#1e293b" fill-opacity="0.8"/>
+    <rect x="451" y="185" width="72.0" height="5.5" rx="2.75" fill="url(#sig-bar-2)"/>
+  </g>
+  <g>
+    <rect x="629" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <text x="647" y="129" class="sans" font-size="12" font-weight="500" fill="#94a3b8">Followers</text>
+    <text x="647" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#4ade80">1</text>
+    <rect x="647" y="185" width="144" height="5.5" rx="2.75" fill="#1e293b" fill-opacity="0.8"/>
+    <rect x="647" y="185" width="21.6" height="5.5" rx="2.75" fill="url(#sig-bar-3)"/>
+  </g>
+</svg>

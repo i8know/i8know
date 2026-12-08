@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="276" viewBox="0 0 850 276" role="img">
+  <defs>
+    <clipPath id="clip-projects">
+      <rect x="1" y="1" width="848" height="274" rx="18"/>
+    </clipPath>
+    <clipPath id="inner-clip-projects">
+      <rect x="16" y="16" width="818" height="244" rx="14"/>
+    </clipPath>
+
+    <!-- Aurora mesh ambient glows -->
+    <radialGradient id="g-blue-projects" cx="19%" cy="4%" r="48%" fx="19%" fy="4%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#1d4ed8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-emerald-projects" cx="70%" cy="16%" r="44%" fx="70%" fy="16%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-violet-projects" cx="62%" cy="100%" r="46%" fx="62%" fy="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-cyan-projects" cx="95%" cy="85%" r="36%" fx="95%" fy="85%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#080c15" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Frame border gradients -->
+    <linearGradient id="outer-stroke-projects" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="inner-stroke-projects" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="top-sheen-projects" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#93c5fd" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#6ee7b7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    @keyframes blink {
+      0%, 58% { opacity: 1; }
+      59%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    
+  </style>
+
+  <!-- Outer aurora glass frame -->
+  <g clip-path="url(#clip-projects)">
+    <rect x="0" y="0" width="850" height="276" fill="#080c15"/>
+    <rect x="0" y="0" width="850" height="276" fill="url(#g-blue-projects)"/>
+    <rect x="0" y="0" width="850" height="276" fill="url(#g-emerald-projects)"/>
+    <rect x="0" y="0" width="850" height="276" fill="url(#g-violet-projects)"/>
+    <rect x="0" y="0" width="850" height="276" fill="url(#g-cyan-projects)"/>
+  </g>
+  <rect x="1" y="1" width="848" height="274" rx="18" fill="none" stroke="url(#outer-stroke-projects)" stroke-width="1.2"/>
+
+  <!-- Inner recessed dark glass surface -->
+  <rect x="16" y="16" width="818" height="244" rx="14" fill="#070b13" fill-opacity="0.72" stroke="url(#inner-stroke-projects)" stroke-width="1"/>
+  <line x1="36" y1="16.5" x2="814" y2="16.5" stroke="url(#top-sheen-projects)" stroke-width="1"/>
+
+    <text x="40" y="51" class="mono" font-size="12" font-weight="700" letter-spacing="2" fill="#60a5fa">PROJECTS.LIST</text>
+  <text x="190" y="51" class="mono" font-size="11.4" fill="#64748b">./projects.sh --all</text>
+  <text x="810" y="51" text-anchor="end" class="mono" font-size="11.4" fill="#64748b">2 projects</text>
+  <line x1="40" y1="66" x2="810" y2="66" stroke="#334155" stroke-opacity="0.6" stroke-width="1"/>
+
+  <g>
+    <rect x="40" y="84" width="376" height="158" rx="12" fill="#090f1c" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <!-- Mini terminal bar -->
+    <circle cx="56" cy="99" r="2.2" fill="#60a5fa"/>
+    <text x="65" y="103" class="mono" font-size="10.8" fill="#94a3b8">GoRaku</text>
+    <circle cx="398" cy="99" r="6" fill="#22c55e" fill-opacity="0.22"/>
+    <circle cx="398" cy="99" r="3.6" fill="#22c55e"/>
+    <line x1="41" y1="114" x2="415" y2="114" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Repo title & accent underscore -->
+    <text x="58" y="143" class="sans" font-size="16" font-weight="800" fill="#f8fafc">GoRaku<tspan class="mono" font-size="14" font-weight="600" fill="#3b82f6"> _</tspan></text>
+
+    <!-- Description -->
+    <text x="58" y="164" class="sans" font-size="11.4" fill="#94a3b8">No description provided.</text>
+
+    <!-- Language pill -->
+    <rect x="58" y="189" width="92" height="21" rx="10.5" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.48" stroke-width="1"/>
+    <text x="104.0" y="203" text-anchor="middle" class="sans" font-size="10.8" font-weight="600" fill="#60a5fa">TypeScript</text>
+
+    <!-- Footer stats -->
+    <text x="58" y="228" class="mono" font-size="10.8" fill="#60a5fa">&#9733; <tspan fill="#e2e8f0" font-weight="600">1</tspan><tspan fill="#64748b">  updated 13h ago</tspan></text>
+
+    <!-- Multi-segment language donut -->
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#3b82f6" stroke-width="6.5" stroke-dasharray="133.93 157.08" stroke-dashoffset="-0.00" transform="rotate(-90 358 179)"/>
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#9333ea" stroke-width="6.5" stroke-dasharray="7.95 157.08" stroke-dashoffset="-133.93" transform="rotate(-90 358 179)"/>
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#f15a29" stroke-width="6.5" stroke-dasharray="6.08 157.08" stroke-dashoffset="-141.88" transform="rotate(-90 358 179)"/>
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#facc15" stroke-width="6.5" stroke-dasharray="5.15 157.08" stroke-dashoffset="-147.97" transform="rotate(-90 358 179)"/>
+    <circle cx="358" cy="179" r="25" fill="none" stroke="#60a5fa" stroke-width="6.5" stroke-dasharray="3.94 157.08" stroke-dashoffset="-153.11" transform="rotate(-90 358 179)"/>
+    <text x="358" y="183" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#f8fafc">85%</text>
+  </g>
+  <g>
+    <rect x="434" y="84" width="376" height="158" rx="12" fill="#090f1c" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <!-- Mini terminal bar -->
+    <circle cx="450" cy="99" r="2.2" fill="#60a5fa"/>
+    <text x="459" y="103" class="mono" font-size="10.8" fill="#94a3b8">GoJake</text>
+    
+    <circle cx="792" cy="99" r="3.6" fill="#64748b"/>
+    <line x1="435" y1="114" x2="809" y2="114" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Repo title & accent underscore -->
+    <text x="452" y="143" class="sans" font-size="16" font-weight="800" fill="#f8fafc">GoJake<tspan class="mono" font-size="14" font-weight="600" fill="#3b82f6"> _</tspan></text>
+
+    <!-- Description -->
+    <text x="452" y="164" class="sans" font-size="11.4" fill="#94a3b8">No description provided.</text>
+
+    <!-- Language pill -->
+    <rect x="452" y="189" width="92" height="21" rx="10.5" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.48" stroke-width="1"/>
+    <text x="498.0" y="203" text-anchor="middle" class="sans" font-size="10.8" font-weight="600" fill="#60a5fa">TypeScript</text>
+
+    <!-- Footer stats -->
+    <text x="452" y="228" class="mono" font-size="10.8" fill="#60a5fa">&#9733; <tspan fill="#e2e8f0" font-weight="600">1</tspan><tspan fill="#64748b">  updated 14d ago</tspan></text>
+
+    <!-- Multi-segment language donut -->
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#3b82f6" stroke-width="6.5" stroke-dasharray="99.83 157.08" stroke-dashoffset="-0.00" transform="rotate(-90 752 179)"/>
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#f15a29" stroke-width="6.5" stroke-dasharray="48.82 157.08" stroke-dashoffset="-99.83" transform="rotate(-90 752 179)"/>
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#60a5fa" stroke-width="6.5" stroke-dasharray="5.32 157.08" stroke-dashoffset="-148.64" transform="rotate(-90 752 179)"/>
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#facc15" stroke-width="6.5" stroke-dasharray="2.82 157.08" stroke-dashoffset="-153.96" transform="rotate(-90 752 179)"/>
+    <circle cx="752" cy="179" r="25" fill="none" stroke="#9333ea" stroke-width="6.5" stroke-dasharray="0.29 157.08" stroke-dashoffset="-156.79" transform="rotate(-90 752 179)"/>
+    <text x="752" y="183" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#f8fafc">64%</text>
+  </g>
+</svg>
