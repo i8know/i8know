@@ -31,3 +31,5 @@
     <img src="./assets/footer-cta.svg" width="850" alt="GitHub @i8know" />
   </a>
 </p>
+
+<!-- live-profile: i8know -->
