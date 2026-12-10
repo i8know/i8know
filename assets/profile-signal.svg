@@ -109,9 +109,9 @@
   <g>
     <rect x="237" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
     <text x="255" y="129" class="sans" font-size="12" font-weight="500" fill="#94a3b8">Contributions</text>
-    <text x="255" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#22d3ee">178</text>
+    <text x="255" y="171" class="sans" font-size="33" font-weight="800" letter-spacing="-1" fill="#22d3ee">195</text>
     <rect x="255" y="185" width="144" height="5.5" rx="2.75" fill="#1e293b" fill-opacity="0.8"/>
-    <rect x="255" y="185" width="124.6" height="5.5" rx="2.75" fill="url(#sig-bar-1)"/>
+    <rect x="255" y="185" width="126.8" height="5.5" rx="2.75" fill="url(#sig-bar-1)"/>
   </g>
   <g>
     <rect x="433" y="102" width="180" height="104" rx="12" fill="#080d17" fill-opacity="0.86" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>

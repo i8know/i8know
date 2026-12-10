@@ -114,23 +114,23 @@
   <g>
     <circle cx="48" cy="117.5" r="4.5" fill="#3b82f6"/>
     <text x="64" y="122" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">TypeScript</text>
-    <text x="280" y="122" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#60a5fa">75%</text>
+    <text x="280" y="122" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#60a5fa">76%</text>
     <rect x="304" y="112" width="504" height="10" rx="5" fill="#1e293b" fill-opacity="0.72"/>
-    <rect x="304" y="112" width="376.2" height="10" rx="5" fill="url(#lang-grad-0)" class="bar-anim" style="animation-delay: 0.00s;"/>
+    <rect x="304" y="112" width="381.3" height="10" rx="5" fill="url(#lang-grad-0)" class="bar-anim" style="animation-delay: 0.00s;"/>
   </g>
   <g>
     <circle cx="48" cy="147.5" r="4.5" fill="#f15a29"/>
     <text x="64" y="152" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">HTML</text>
-    <text x="280" y="152" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#f97316">17%</text>
+    <text x="280" y="152" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#f97316">16%</text>
     <rect x="304" y="142" width="504" height="10" rx="5" fill="#1e293b" fill-opacity="0.72"/>
-    <rect x="304" y="142" width="84.3" height="10" rx="5" fill="url(#lang-grad-1)" class="bar-anim" style="animation-delay: 0.10s;"/>
+    <rect x="304" y="142" width="82.8" height="10" rx="5" fill="url(#lang-grad-1)" class="bar-anim" style="animation-delay: 0.10s;"/>
   </g>
   <g>
     <circle cx="48" cy="177.5" r="4.5" fill="#9333ea"/>
     <text x="64" y="182" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">CSS</text>
     <text x="280" y="182" text-anchor="end" class="sans" font-size="13" font-weight="700" fill="#a855f7">3%</text>
     <rect x="304" y="172" width="504" height="10" rx="5" fill="#1e293b" fill-opacity="0.72"/>
-    <rect x="304" y="172" width="16.3" height="10" rx="5" fill="url(#lang-grad-2)" class="bar-anim" style="animation-delay: 0.20s;"/>
+    <rect x="304" y="172" width="16.4" height="10" rx="5" fill="url(#lang-grad-2)" class="bar-anim" style="animation-delay: 0.20s;"/>
   </g>
   <g>
     <circle cx="48" cy="207.5" r="4.5" fill="#facc15"/>
